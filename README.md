@@ -1,8 +1,8 @@
-# Snowchess downloads
+# Snowchess updates
 
-Installers and updates for Snowchess, a chess app for Windows. It is a personal project, shared with friends, and comes without any warranty.
+Updates for Snowchess, a chess app for Windows. It is a personal project, shared with friends, and comes without any warranty.
 
-Get the newest version from the [releases page](https://github.com/whiskerrogue82/snowchess-downloads/releases/latest).
+There is nothing to download by hand: installed copies get their updates from here by themselves. The full installer isn't published.
 
 ## Licences
 
